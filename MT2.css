@@ -1,0 +1,63 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #14174a;
+    background: linear-gradient(#efefef 50%, #466ee0 50%); /* half grey, half blue */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* the white box in the middle */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    background: white;
+    padding: 20px 30px 50px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* top bar */
+.navbar { display: flex; align-items: center; gap: 20px; font-size: 13px; margin-bottom: 30px; }
+.logo { font-size: 30px; color: #7b869c; margin-right: auto; } /* auto pushes the rest to the right */
+.logo span, .discount { color: #466ee0; }
+.search { width: 270px; height: 36px; padding: 0 15px; border: none; border-radius: 8px; background: #f0f1f5; }
+.profile { width: 32px; height: 32px; border-radius: 50%; background: #12305e; color: white; text-align: center; line-height: 32px; }
+
+/* laptop photo on the left */
+.product { display: flex; align-items: center; gap: 50px; }
+.image-box {
+    width: 50%;
+    height: 400px;
+    border: 1px solid #dcdfe8;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.image-box img { width: 85%; margin: 40px 0; }
+
+/* little slider dots */
+.dots { display: flex; gap: 5px; }
+.dots span { width: 6px; height: 6px; border-radius: 10px; background: #c5c9d6; }
+.dots .active { width: 20px; background: #466ee0; }
+
+/* name, rating and price on the right */
+.info { width: 45%; }
+h1 { font-size: 24px; margin-bottom: 15px; }
+.description, .rating { font-size: 14px; color: #737a91; margin-bottom: 20px; }
+.rating { font-size: 12px; }
+.rating span { background: #466ee0; color: white; padding: 3px 8px; border-radius: 3px; margin-right: 5px; }
+.discount { font-size: 14px; }
+.price { font-size: 26px; font-weight: 700; margin-bottom: 25px; }
+.price del { font-size: 15px; font-weight: 400; color: #8a90a6; }
+
+/* buttons */
+button { height: 40px; border: none; border-radius: 8px; margin-right: 10px; font-family: inherit; font-weight: 600; cursor: pointer; }
+.wishlist, .cart { background: #dfe7f7; color: #466ee0; }
+.wishlist { width: 40px; border-radius: 50%; color: #8c9bc4; }
+.buy { width: 130px; background: #466ee0; color: white; }
+.cart { width: 145px; }
